@@ -3,11 +3,21 @@
 # ARMANDO PACAMPARA JR.
 **Computer Science Student | Software Developer / Cybersecurity**
 
-Pasig City, Philippines
+San Miguel, Pasig City, Philippines
 
-[![GitHub](https://img.shields.io/badge/GitHub-Mandokzie-181717?style=flat-square&logo=github)](https://github.com/Mandokzie)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Armando%20Pacampara-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/armando-pacampara)
-[![Email](https://img.shields.io/badge/Email-mandopacampara%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mandopacampara@gmail.com)
+<p align="center">
+  <a href="https://github.com/Mandokzie">
+    <img src="./assets/github.svg" width="34" height="34" alt="GitHub" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://linkedin.com/in/armando-pacampara">
+    <img src="./assets/linkedin.svg" width="34" height="34" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:mandopacampara@gmail.com">
+    <img src="./assets/gmail.svg" width="34" height="34" alt="Email" />
+  </a>
+</p>
 
 </div>
 
