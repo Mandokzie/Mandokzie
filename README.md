@@ -6,17 +6,7 @@
 San Miguel, Pasig City, Philippines
 
 <p align="center">
-  <a href="https://github.com/Mandokzie">
-    <img src="./assets/github.svg" width="34" height="34" alt="GitHub" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://linkedin.com/in/armando-pacampara">
-    <img src="./assets/linkedin.svg" width="34" height="34" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:mandopacampara@gmail.com">
-    <img src="./assets/gmail.svg" width="34" height="34" alt="Email" />
-  </a>
+  <a href="https://github.com/Mandokzie"><img src="./assets/github.svg" width="34" height="34" alt="GitHub" /></a>&nbsp;&nbsp;<a href="https://linkedin.com/in/armando-pacampara"><img src="./assets/linkedin.svg" width="34" height="34" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:mandopacampara@gmail.com"><img src="./assets/gmail.svg" width="34" height="34" alt="Email" /></a>
 </p>
 
 </div>
